@@ -1,0 +1,6 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && C:/msys64/mingw64/bin/g++.exe -fdiagnostics-color=always -g -I\"$workspaceRoot/dependencies/GLFW/include\" -I\"$workspaceRoot/dependencies/GLAD/include\" $fileName \"$workspaceRoot/dependencies/GLAD/src/glad.c\" \"$workspaceRoot/libs\" -o $fileNameWithoutExt.exe -L\"$workspaceRoot/dependencies/GLFW/lib-mingw-w64\" -lglfw3 -lgdi32 -lopengl32 && $dir$fileNameWithoutExt.exe"
+    },
+    "discord.enabled": true
+}
